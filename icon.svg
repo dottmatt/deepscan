@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0a0f"/>
+  <rect x="1" y="1" width="510" height="510" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.3"/>
+  <!-- Hexagon shape -->
+  <polygon points="256,80 390,158 390,314 256,392 122,314 122,158" fill="none" stroke="#00ff88" stroke-width="6" opacity="0.8"/>
+  <polygon points="256,120 360,178 360,294 256,352 152,294 152,178" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.3"/>
+  <!-- Eye/scan icon center -->
+  <circle cx="256" cy="236" r="40" fill="none" stroke="#00ff88" stroke-width="5"/>
+  <circle cx="256" cy="236" r="14" fill="#00ff88"/>
+  <!-- Scan lines -->
+  <line x1="152" y1="236" x2="200" y2="236" stroke="#00ff88" stroke-width="4"/>
+  <line x1="312" y1="236" x2="360" y2="236" stroke="#00ff88" stroke-width="4"/>
+  <!-- DS text -->
+  <text x="256" y="430" font-family="monospace" font-size="48" font-weight="bold" fill="#00ff88" text-anchor="middle" letter-spacing="8">DS</text>
+</svg>
